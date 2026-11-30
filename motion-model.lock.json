@@ -1,0 +1,17 @@
+{
+  "engine": "TPS TED body motion",
+  "source_repository": "https://github.com/yoyo-nb/Thin-Plate-Spline-Motion-Model",
+  "source_commit": "c616878812c9870ed81ac72561be2676fd7180e2",
+  "code_license": "MIT",
+  "checkpoint": {
+    "filename": "ted.pth.tar",
+    "bytes": 350993469,
+    "sha256": "b067b374bf9bd11dcc1a00261c323264ccefaded449690aa4c3f6f16ac0ea0ed",
+    "author_download": "https://disk.yandex.com/d/bWopgbGj1ZUV1w",
+    "installed_path": "models/motion/ted.pth.tar"
+  },
+  "inference_sizes": [
+    256,
+    384
+  ]
+}

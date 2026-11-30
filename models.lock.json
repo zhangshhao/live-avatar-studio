@@ -1,0 +1,32 @@
+{
+  "stabilityai/sd-turbo": {
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "license": null,
+    "url": "https://huggingface.co/stabilityai/sd-turbo"
+  },
+  "Lykon/dreamshaper-8": {
+    "revision": "a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917",
+    "license": "creativeml-openrail-m",
+    "url": "https://huggingface.co/Lykon/dreamshaper-8"
+  },
+  "latent-consistency/lcm-lora-sdv1-5": {
+    "revision": "cf2fced511dbe7e26c8d1d397e728fbab875db4b",
+    "license": "openrail++",
+    "url": "https://huggingface.co/latent-consistency/lcm-lora-sdv1-5"
+  },
+  "h94/IP-Adapter": {
+    "revision": "018e402774aeeddd60609b4ecdb7e298259dc729",
+    "license": "apache-2.0",
+    "url": "https://huggingface.co/h94/IP-Adapter"
+  },
+  "lllyasviel/control_v11p_sd15_openpose": {
+    "revision": "9ae9f970358db89e211b87c915f9535c6686d5ba",
+    "license": "openrail",
+    "url": "https://huggingface.co/lllyasviel/control_v11p_sd15_openpose"
+  },
+  "madebyollin/taesd": {
+    "revision": "614f76814bbe30edbe2e627ace1c2234c81a2c0e",
+    "license": "mit",
+    "url": "https://huggingface.co/madebyollin/taesd"
+  }
+}
